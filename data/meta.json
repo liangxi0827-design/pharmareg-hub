@@ -1,0 +1,20 @@
+{
+ "updatedAt": "2026-12-12T04:31:04.345Z",
+ "checkedAt": "2026-12-12T04:31:04.345Z",
+ "dataSha": "e3e97da1b98194aff7ae1e8f84ae16be3c94df85",
+ "cde": {
+  "updatedAt": "2026-12-12T04:30:43.778Z",
+  "file": "cde-yfb.json",
+  "rows": 44073,
+  "counts": {
+   "原料药": 20088,
+   "药用辅料": 7499,
+   "药包材": 16486
+  }
+ },
+ "hub": {
+  "updatedAt": "2026-12-12T04:31:04.345Z",
+  "file": "hub.json"
+ },
+ "engine": "local-sync"
+}
