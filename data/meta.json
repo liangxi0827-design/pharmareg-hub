@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-25T05:25:44.937Z",
- "checkedAt": "2026-12-25T13:22:29.549Z",
+ "checkedAt": "2026-12-25T17:06:45.939Z",
  "dataSha": "f69631f22a102d78b9dbefe271cf59bc25c99b75",
  "cde": {
   "updatedAt": "2026-12-25T05:25:14.065Z",
@@ -17,7 +17,7 @@
   "file": "hub.json"
  },
  "news": {
-  "updatedAt": "2026-12-25T13:22:29.549Z",
+  "updatedAt": "2026-12-25T17:06:45.939Z",
   "items": 255,
   "added": 0,
   "lastSync": "2026-12-25T05:25:19.705Z"
